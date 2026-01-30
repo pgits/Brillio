@@ -1,0 +1,204 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║           HOW TO DEMO YOUR APP - VISUAL GUIDE                     ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+STEP 1: START THE SERVER
+─────────────────────────────────────────────────────────────────────
+Terminal:
+┌─────────────────────────────────────────────────────────────────┐
+│ $ cd graphql-server                                             │
+│ $ npm start                                                     │
+│                                                                 │
+│ > graphql-server@1.0.0 start                                   │
+│ > node index.js                                                 │
+│                                                                 │
+│ 🚀 GraphQL Server ready at http://localhost:4000/              │
+│ ✓ READY TO DEMO!                                               │
+└─────────────────────────────────────────────────────────────────┘
+
+
+STEP 2: OPEN EXPO GO ON YOUR PHONE
+─────────────────────────────────────────────────────────────────────
+On iPhone/Android:
+┌─────────────────────────────────────────────────────────────────┐
+│  📱 Expo Go                                                      │
+│  ┌───────────────────────────────────────────────────────────┐ │
+│  │  🔍 Search...                          ← TAP HERE          │ │
+│  └───────────────────────────────────────────────────────────┘ │
+│                                                                 │
+│  Type: @pgits/expo-project                                      │
+│                                                                 │
+│  ┌───────────────────────────────────────────────────────────┐ │
+│  │ 📦 @pgits/expo-project                                     │ │
+│  │    Brillio - Product Catalog                               │ │
+│  │                                          [Open] ← TAP       │ │
+│  └───────────────────────────────────────────────────────────┘ │
+└─────────────────────────────────────────────────────────────────┘
+
+
+STEP 3: YOUR APP OPENS
+─────────────────────────────────────────────────────────────────────
+┌─────────────────────────────────────────────────────────────────┐
+│  Brillio - Product Catalog                                      │
+│  ┌───────────────────────────────────────────────────────────┐ │
+│  │                                                            │ │
+│  │  Welcome! 👋                                               │ │
+│  │                                                            │ │
+│  │  (This is the default home screen - not your work)        │ │
+│  │                                                            │ │
+│  └───────────────────────────────────────────────────────────┘ │
+│                                                                 │
+│  ┌─────────┬─────────┬─────────┐                               │
+│  │  Home   │ Explore │Products │  ← TAP PRODUCTS!              │
+│  │  🏠     │   ✈️   │   🛒   │                               │
+│  └─────────┴─────────┴─────────┘                               │
+└─────────────────────────────────────────────────────────────────┘
+
+
+STEP 4: YOU'RE ON THE PRODUCTS TAB - YOUR WORK! ⭐
+─────────────────────────────────────────────────────────────────────
+┌─────────────────────────────────────────────────────────────────┐
+│  COLLECTION NO. 01                                              │
+│                                                                 │
+│  Featured                                                       │
+│  Products                                                       │
+│  ─── Curated Excellence                                         │
+│                                                                 │
+│  ┌───────────────────────────────────────────────────────────┐ │
+│  │                                                            │ │
+│  │     [Wireless Headphones Image]                            │ │
+│  │                          ╔════════╗                        │ │
+│  │                          ║ $89.99 ║ ← Floating price       │ │
+│  │                          ╚════════╝                        │ │
+│  ├────────────────────────────────────────────────────────────┤ │
+│  │ ─                                                          │ │
+│  │ Wireless Headphones                    ← TAP ANYWHERE      │ │
+│  │ PREMIUM SELECTION                         ON THIS CARD!    │ │
+│  └───────────────────────────────────────────────────────────┘ │
+│                                                                 │
+│  ┌───────────────────────────────────────────────────────────┐ │
+│  │     [Smart Watch Image]                                    │ │
+│  │  ╔════════╗                                                │ │
+│  │  ║$299.99 ║                                                │ │
+│  │  ╚════════╝                                                │ │
+└─────────────────────────────────────────────────────────────────┘
+
+
+STEP 5: MODAL APPEARS AFTER TAPPING! ✨
+─────────────────────────────────────────────────────────────────────
+┌─────────────────────────────────────────────────────────────────┐
+│  [Blurred Background]                              [X] ← CLOSE  │
+│  ┌─────────────────────────────────────────────────────────┐   │
+│  │ [ELECTRONICS]                                           │   │
+│  │                                                         │   │
+│  │     [Large Product Image - 400px]                      │   │
+│  │                                                         │   │
+│  │                                                         │   │
+│  ├─────────────────────────────────────────────────────────┤   │
+│  │ ─ PREMIUM SELECTION                                     │   │
+│  │                                                         │   │
+│  │ Wireless Headphones                                     │   │
+│  │                                                         │   │
+│  │ ╭─────────────╮                                         │   │
+│  │ │             │                                         │   │
+│  │ │   $89.99    │  ← Ornamental frame (signature!)       │   │
+│  │ │             │                                         │   │
+│  │ ╰─────────────╯                                         │   │
+│  │                                                         │   │
+│  │ ─── ◆ ───                                               │   │
+│  │                                                         │   │
+│  │ ABOUT THIS PRODUCT                                      │   │
+│  │                                                         │   │
+│  │ Premium wireless headphones with noise                  │   │
+│  │ cancellation and 30-hour battery life.                  │   │
+│  │                      ↕                                   │   │
+│  │                  (Scrollable)                           │   │
+│  │                                                         │   │
+│  │                    ────                                 │   │
+│  └─────────────────────────────────────────────────────────┘   │
+│            ↑ TAP BACKGROUND TO CLOSE                            │
+└─────────────────────────────────────────────────────────────────┘
+
+
+STEP 6: POINT OUT FEATURES WHILE SHOWING
+─────────────────────────────────────────────────────────────────────
+
+What to Say                          What They See
+──────────────────────────────────────────────────────────────────
+"Notice the editorial design"  →  Serif fonts, warm colors
+
+"GraphQL data in real-time"    →  Products from server
+
+"Watch the smooth animation"   →  [Tap card] → Modal slides up
+
+"Glassmorphism effects"        →  Blurred backdrop, category badge
+
+"Ornamental price frame"       →  Point at corner brackets ⭐
+
+"Full product details"         →  Image, name, price, description
+
+"Dark mode support"            →  Toggle dark mode = warm bronze
+
+"Pull to refresh"              →  Drag down list to refresh
+
+
+STEP 7: CLOSE AND SHOW ANOTHER
+─────────────────────────────────────────────────────────────────────
+
+Close the modal:
+  • Tap the [X] button (top-right)
+  • OR tap the blurred background
+  • Modal smoothly slides down
+
+Open another product to show consistency!
+
+
+DEMO COMPLETE! 🎉
+─────────────────────────────────────────────────────────────────────
+
+You just showed:
+  ✓ GraphQL integration
+  ✓ Editorial Luxe design
+  ✓ Interactive modals
+  ✓ Smooth animations
+  ✓ Glassmorphism
+  ✓ Premium typography
+  ✓ Dark mode support
+
+Total time: 30-60 seconds!
+
+
+QUICK TROUBLESHOOTING
+─────────────────────────────────────────────────────────────────────
+
+Problem: "Network request failed" or error message
+Solution: Server isn't accessible from phone
+
+  Option A: Use iOS Simulator or Android Emulator instead
+    $ npx expo start
+    Press 'i' for iOS or 'a' for Android
+    ✓ Works perfectly with localhost:4000
+
+  Option B: Use your local network IP
+    $ ipconfig getifaddr en0  # Get your IP
+    Update graphql-provider.tsx with your IP
+    $ npx eas-cli update --branch production
+
+
+REMEMBER
+─────────────────────────────────────────────────────────────────────
+
+✓ Server MUST be running (terminal 1)
+✓ Tap Products tab (not Home/Explore)
+✓ The modal is your showcase
+✓ Ornamental price frame = signature
+✓ Start in dark mode for premium look
+
+
+═══════════════════════════════════════════════════════════════════
+
+Your App: @pgits/expo-project
+Version: 54.4.0
+Feature: Products Tab with Interactive Modals
+
+═══════════════════════════════════════════════════════════════════
