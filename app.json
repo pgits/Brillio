@@ -1,8 +1,9 @@
 {
   "expo": {
-    "name": "expo-project",
+    "name": "Brillio - Product Catalog",
     "slug": "expo-project",
-    "version": "1.0.0",
+    "version": "54.4.0",
+    "description": "Editorial Luxe product catalog with GraphQL and interactive detail modals",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "expo-project",
